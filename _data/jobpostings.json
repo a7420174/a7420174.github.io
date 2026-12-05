@@ -330,31 +330,6 @@
     {
       "@type": "JobPosting",
       "datePosted": "2026-11-28",
-      "description": "경력 3년 이상 10년 이하, 학력무관. 생명정보학·의료정보학·생명과학·컴퓨터공학 등 관련 전공, Linux CLI 활용, Python 기반 데이터 처리·분석, NGS 유전체·오믹스 분석 이해, FASTQ/BAM/CRAM/VCF 등 파일 형식 이해 임상유전체·암유전체·오믹스 데이터 분석, SNV·INDEL·CNV 변이 탐지와 변이 해석 알고리즘 개발, 분석 파이프라인 설계와 운영, 유전체 변이·오믹스 데이터베이스 구축, 데이터 표준화·품질관리 체계 마련 WDL·Nextflow·Snakemake 파이프라인 개발 경험, 변이 해석·임상 보고서 작성 경험, HGVS·ACMG/AMP·GA4GH 표준 활용 경험, LLM 기반 코딩 도구 활용 경험",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)엔젠바이오 (AI SW본부 Bioinformatics팀)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "구로구",
-          "addressRegion": "서울특별시",
-          "postalCode": "08295",
-          "streetAddress": "디지털로 288"
-        }
-      },
-      "title": "(주)엔젠바이오 (AI SW본부 Bioinformatics팀) - Bioinformatics팀 경력직 (1명)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55465054",
-      "validThrough": "2026-12-03"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-28",
       "description": "생물정보학·생명과학·통계학 등 관련 전공. 박사는 신입 또는 관련 경력 3년 내외, 석사는 실무 경력 4년 이상. R·Python 등 프로그래밍 언어와 바이오인포매틱스 분석 툴 실무 활용 능력 비임상·동물실험에서 나온 유전체·전사체(NGS 등)와 생물학적 데이터 처리·분석, 약물 반응·질환 관련 바이오마커 데이터 스크리닝과 결과 시각화, 연구팀이 쓰는 데이터 분석 파이프라인 구축·유지 RNA-seq·scRNA-seq 등 오믹스 데이터 실무 분석 경험, 비임상 데이터 연계 분석 경험, Linux 환경 및 파이프라인 운영 경험",
       "directApply": false,
       "employmentType": "FULL_TIME",
@@ -526,6 +501,155 @@
       "title": "(주)아이엠비디엑스 (IMBdx) - 생물정보학 전문가(BI) (1명)",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55654559",
       "validThrough": "2027-01-23"
+    }
+  ],
+  "Bioinformatics-채용공고-2026년-12월-1주차": [
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-05",
+      "description": "경력 무관, 신입 지원 가능. 대졸(4년제) 이상 보건의료빅데이터 기반 의학통계 분석, NGS 데이터 분석, 공간 전사체 데이터 분석·관리, 이미지 기반 데이터분석 플랫폼 구축 지원, 생명정보분석 코어시스템 구축 지원",
+      "directApply": false,
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "경북대학교병원 생명의학연구원"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "대구중구",
+          "addressRegion": "대구광역시",
+          "streetAddress": "대구 중구 동덕로 130"
+        }
+      },
+      "title": "경북대학교병원 생명의학연구원 - 의학통계·생명정보 분석 연구",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55708397",
+      "validThrough": "2026-12-13"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-05",
+      "description": "경력 3~10년, 석사 이상. 생명과학·생물정보학·유전체학·통계학·컴퓨터과학 등 관련 전공. scRNA-seq과 공간전사체 데이터를 모두 실제 프로젝트에서 다뤄 본 경험이 필수이고 R이나 Python으로 분석할 수 있어야 합니다. Seurat·Scanpy 활용 경험도 봅니다 scRNA-seq 데이터 QC·필터링·클러스터링·주석·시각화, 공간전사체 전처리와 QC·spatial 시각화, differential expression·pathway·cell-cell interaction 등 downstream 분석, 고객 맞춤형 분석 리포트 작성, 신규 분석 파이프라인 구축·최적화, bacteria/virus custom probe 기반 분석 전략 검토 박사 학위, Visium·Xenium 등 플랫폼 경험",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)디코드셀"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "금천구",
+          "addressRegion": "서울특별시",
+          "postalCode": "08511",
+          "streetAddress": "서울 금천구"
+        }
+      },
+      "title": "(주)디코드셀 - 단일세포·공간전사체 데이터분석 및 파이프라인 개발 담당자",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55595963",
+      "validThrough": "2026-12-16"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-05",
+      "description": "석사 이상. 2026년 석사 이상 졸업자 또는 2027년 2월 졸업예정자 필수. 생명정보·생명과학·통계·컴퓨터 등 관련 전공. Python으로 분석 코드를 직접 작성할 수 있고 머신러닝·딥러닝 모델을 만들어 본 경험 AI로 유전체·단백체·대사체 데이터를 정리하고 분석, 머신러닝·딥러닝 기반 바이오마커 발굴 연구, AI 기반 Bioinformatics 분석 파이프라인 개발, 병원·제약사와 함께하는 연구과제 지원 AI 바이오마커 발굴·질병 예측 모델 연구, pathway·네트워크 분석, LLM·AI Agent 연구 활용",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)셀키에이아이 (Cellkey AI)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "서초구",
+          "addressRegion": "서울특별시",
+          "postalCode": "06611",
+          "streetAddress": "강남·관악·동작·성동, 경기 과천·광명·성남·안산 중 선택"
+        }
+      },
+      "title": "(주)셀키에이아이 (Cellkey AI) - Bioinformatics AI 연구원 (전문연구요원, 신입)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55404238",
+      "validThrough": "2026-12-26"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-05",
+      "description": "경력 무관, 신입도 지원할 수 있습니다. 석사 이상. 학부는 생명과학·약학·화학·공학 계열, 대학원은 IT+BT 융합·의생명공학·신약개발 관련 전공 AI 기반 신약개발 연구·분석, IT+BT 융합 기술을 활용한 신약개발, 항체 및 저분자 화합물 연구개발, 컴퓨터 기반 분자 구조·상호작용 분석, ABC 플랫폼을 활용한 후보물질 분석, 바이오·화학 연구데이터 분석 생물정보학·화학정보학 지식, Python 활용, 항체·단백질 구조 분석, 분자 모델링·시뮬레이션 경험",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)에이아이클라우드"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "포항시 북구",
+          "addressRegion": "경상북도",
+          "postalCode": "37673",
+          "streetAddress": "포항지식산업센터"
+        }
+      },
+      "title": "(주)에이아이클라우드 - 신약개발 IT+BT 융합연구원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55720245",
+      "validThrough": "2026-12-31"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-05",
+      "description": "경력 무관, 신입 지원 가능. 대졸(4년제) 이상. Python이나 R로 데이터를 분석하고 AI·머신러닝 모델을 구현할 수 있어야 하며 통계와 머신러닝 기초를 이해하고 있어야 합니다 임상 2상·전임상·공개 데이터를 모아 정제하고 통합 Data Pool 구축, 임상 기능지표와 NMJ 관련 변수 표준화, FSI 입력체계 설계, Python·R 기반 통계·머신러닝 예측모델 개발과 성능평가, 분석 데이터 QC·문서화·시각화 바이오인포매틱스·생명정보학·AI·통계 전공, 임상·전임상 데이터 분석과 ML 모델 검증, SQL 및 데이터 파이프라인 경험",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)케이에스비튜젠"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "노원구",
+          "addressRegion": "서울특별시",
+          "streetAddress": "서울과학기술대학교"
+        }
+      },
+      "title": "(주)케이에스비튜젠 - 바이오 데이터·AI 분석 연구원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55733535",
+      "validThrough": "2027-01-31"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-05",
+      "description": "분자생물학·유전학·유전체학·신경과학·면역학·줄기세포생물학·암생물학·생명공학·전산생물학 등 관련 분야 박사학위 소지자나 취득 예정자. 실험 연구, 전산 분석, 융합 연구 어느 쪽 경험이어도 지원할 수 있습니다. 단일세포 유전체 분석 경험은 있으면 좋지만 필수는 아닙니다 단일세포·공간 유전체 분석 기술을 개발하고 활용, 후성유전체와 3차원 유전체 구조가 세포 정체성·노화·질환에 미치는 영향 연구, SHARE-seq·ME-seq·ChromE-seq 같은 차세대 분석법 개발, 대규모 단일세포 멀티오믹스 데이터 통합 분석과 새 분석 방법 개발",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Icahn School of Medicine at Mount Sinai (Ma Lab), 미국 뉴욕"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "맨해튼",
+          "addressRegion": "뉴욕",
+          "streetAddress": "미국 뉴욕 맨해튼"
+        }
+      },
+      "title": "Icahn School of Medicine at Mount Sinai (Ma Lab), 미국 뉴욕 - Postdoctoral Fellow — Single-cell Genomics, Epigenetics, Aging, Hematopoiesis",
+      "url": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10068148",
+      "validThrough": "2027-02-12"
     }
   ]
 }

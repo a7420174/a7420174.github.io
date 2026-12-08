@@ -53,31 +53,6 @@
     {
       "@type": "JobPosting",
       "datePosted": "2026-11-21",
-      "description": "대학교 졸업(4년) 이상, 생물정보학·유전체학·통계유전학·동물유전학 등 관련 전공, Genomic Analysis 경험, Python·R 프로그래밍 가능 유전체 빅데이터 분석과 관리, 분석 시스템·프로그램 개발, NGS/WGS/RNA-seq/메타제놈/GWAS 분석, Plink·PCA·gBLUP 등 통계유전 분석",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)티엔티리써치"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "세종특별자치시",
-          "addressRegion": "세종특별자치시",
-          "postalCode": "30103",
-          "streetAddress": "집현동"
-        }
-      },
-      "title": "(주)티엔티리써치 - 빅데이터 센터 채용공고 (유전체 빅데이터 분석)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55242078",
-      "validThrough": "2026-12-07"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-21",
       "description": "석사학위 이상, 생명과학·생물정보학·유전학 등 관련 전공, 2026년도 전문연구요원 신규 편입 대상자, 인천 송도 근무 가능 NGS·Array 데이터 분석, 생물정보학 분석 프로그램 개발, 바이오뱅크 정보·보안 관리, 유전정보 자원 데이터 수집과 이력 관리",
       "directApply": false,
       "employmentType": "FULL_TIME",
@@ -149,31 +124,6 @@
       "title": "(재)목암생명과학연구소 - Computational Biology 연구원",
       "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55425440",
       "validThrough": "2026-12-28"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-21",
-      "description": "석사 이상, 생물정보학·전산생물학·뇌신경과학 분야 학위, 관련 연구 경력자 우대, 국가연구개발사업 수행 경험 우대 생물정보학 또는 뇌 인지신경과학 분야 연구과제 기획·수행, 신규 연구과제 기획 및 연구계획서 작성",
-      "directApply": false,
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(재)아시안치매재단"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "동구",
-          "addressRegion": "광주광역시",
-          "postalCode": "61475",
-          "streetAddress": "생명공학관"
-        }
-      },
-      "title": "(재)아시안치매재단 - 생물정보학 또는 뇌(인지)신경과학 분야 연구원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55221649",
-      "validThrough": "2026-12-06"
     },
     {
       "@type": "JobPosting",

@@ -178,56 +178,6 @@
     {
       "@type": "JobPosting",
       "datePosted": "2026-11-21",
-      "description": "석사 이상, 생명정보학·계산생물학·구조생물학·단백질공학·컴퓨터공학 등 관련 전공, 단백질 3D 구조 모델링·도킹 도구 활용, Python/R 데이터 분석 및 Linux 환경 경험 Excalibur AI 플랫폼 기반 신규 항체·어피바디 후보 발굴, AlphaFold·RoseTTAFold·RFdiffusion·ProteinMPNN 활용 3차원 구조 예측 및 de novo binder 설계, 결합력 예측·에피토프 매핑·분자 동역학 시뮬레이션, wet-lab 데이터 기반 모델 재학습",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "앱클론(주)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "구로구",
-          "addressRegion": "서울특별시",
-          "postalCode": "08295",
-          "streetAddress": "서울 구로구"
-        }
-      },
-      "title": "앱클론(주) - AI 항체·어피바디 신약 발굴(Excalibur) 연구원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55472419",
-      "validThrough": "2026-12-11"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-21",
-      "description": "박사 졸업(예정자 가능), 경력 무관, 딥러닝 응용 분야 논문 또는 3년 이상 기업·연구소 경력, 화학·생화학·생명과학 등 신약개발 관련 분야 경험 우대 관찰→가설 생성→실험 설계→가설 수정의 연구 사이클 수행, AI 모델에 쓸 데이터 수집·정제, 신약개발 AI 모델 검증과 제품화",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)히츠 (AI 신약개발 플랫폼 기업 HITS)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "강남구",
-          "addressRegion": "서울특별시",
-          "postalCode": "06134",
-          "streetAddress": "재택 근무 가능"
-        }
-      },
-      "title": "(주)히츠 (AI 신약개발 플랫폼 기업 HITS) - AI Scientist (스타펠로우십 트랙)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55543648",
-      "validThrough": "2026-12-11"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-21",
       "description": "석사 이상, 경력 3~8년, 질량분석 데이터 처리·정량·QC 경험, 단백질-약물 활성 예측 모델링 경험 우대 HRMS 질량분석 데이터 처리·정량·QC와 통계 분석, 약물 처리에 따른 단백질 변화 분석과 타깃 후보 도출, 실험 설계 단계 참여, 단백질-약물 활성 예측 모델 개발·고도화와 벤치마크 설계, 바이오메디컬 데이터베이스 통합 분석과 데이터 플랫폼 운영",
       "directApply": false,
       "employmentType": "FULL_TIME",
@@ -277,31 +227,6 @@
     }
   ],
   "Bioinformatics-채용공고-2026년-11월-4주차": [
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-28",
-      "description": "생물정보학·생명과학·통계학 등 관련 전공. 박사는 신입 또는 관련 경력 3년 내외, 석사는 실무 경력 4년 이상. R·Python 등 프로그래밍 언어와 바이오인포매틱스 분석 툴 실무 활용 능력 비임상·동물실험에서 나온 유전체·전사체(NGS 등)와 생물학적 데이터 처리·분석, 약물 반응·질환 관련 바이오마커 데이터 스크리닝과 결과 시각화, 연구팀이 쓰는 데이터 분석 파이프라인 구축·유지 RNA-seq·scRNA-seq 등 오믹스 데이터 실무 분석 경험, 비임상 데이터 연계 분석 경험, Linux 환경 및 파이프라인 운영 경험",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)에스씨바이오 (SC바이오)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "유성구",
-          "addressRegion": "대전광역시",
-          "postalCode": "34126",
-          "streetAddress": "테크노2로 94-14"
-        }
-      },
-      "title": "(주)에스씨바이오 (SC바이오) - 바이오인포매틱스(Bioinformatics) 전담 선임급 (1명)",
-      "url": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10066268",
-      "validThrough": "2026-12-08"
-    },
     {
       "@type": "JobPosting",
       "datePosted": "2026-11-28",
@@ -600,6 +525,225 @@
       "title": "Icahn School of Medicine at Mount Sinai (Ma Lab), 미국 뉴욕 - Postdoctoral Fellow — Single-cell Genomics, Epigenetics, Aging, Hematopoiesis",
       "url": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10068148",
       "validThrough": "2027-02-12"
+    }
+  ],
+  "Bioinformatics-채용공고-2026년-12월-2주차": [
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-12",
+      "description": "경력 1~15년, 석사 이상. AI·컴퓨터공학·화학정보학·생물정보학·계산화학 등 관련 전공. AI/ML 또는 딥러닝 모델 연구·개발 경험, Python·PyTorch 활용 능력 AI/ML로 신약 후보물질을 발굴하고 분자설계 모델을 연구, Molecular Property·Binding Affinity 예측 모델 개발, GNN·Transformer·생성형 AI로 분자설계 알고리즘, Protein-Ligand Interaction 및 분자구조 예측, Virtual Screening·Hit Discovery·Lead Optimization 제약사·AI 신약개발 바이오텍 R&D 경력, Molecular Generation·Diffusion Model·Structure Prediction 연구, RDKit·DeepChem·PyTorch Geometric 활용",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)스카우트 (제약·바이오 전문 서치펌, 딥테크 고객사 포지션)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "",
+          "addressRegion": "서울특별시",
+          "streetAddress": "공고 표기: 강남구 언주로 431 삼봉빌딩"
+        }
+      },
+      "title": "(주)스카우트 (제약·바이오 전문 서치펌, 딥테크 고객사 포지션) - AI Drug Discovery Research Scientist (~수석급, 1명)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55779963",
+      "validThrough": "2026-12-23"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-12",
+      "description": "생물정보학·컴퓨터과학·이론화학 등 관련 분야 박사학위, Python 및 C/C++ 프로그래밍 능력, RNA 구조·생물정보학 전문성, 국제 학술지 게재 실적 RNA 구조 및 생물정보학 분야 독자 연구 프로파일 구축, 상위 학술지 논문 게재와 학회 발표, 연구비 신청 참여, 학과 강의 담당, ViennaRNA Package 소프트웨어 개발·유지보수 ViennaRNA 소프트웨어 패키지 활용 경험",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "University of Vienna 화학부 이론화학과 (Ivo Hofacker 연구팀)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "빈",
+          "addressRegion": "",
+          "streetAddress": "오스트리아 빈"
+        }
+      },
+      "title": "University of Vienna 화학부 이론화학과 (Ivo Hofacker 연구팀) - University Assistant Post Doc - RNA Bioinformatics",
+      "url": "https://jobs.ac.kr/recruit-detail/2006302",
+      "validThrough": "2026-12-24"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-12",
+      "description": "생물정보학·계산생물학·컴퓨터과학·유전체학 등 관련 분야 박사학위, 딥러닝·자연어처리 배경, Python 및 TensorFlow·PyTorch 활용, 생물정보학 도구와 유전체 데이터 분석 경험 트랜스포머 기반 세균 유전체 언어 모델 개발·구현, 대규모 세균 유전체 데이터 학습·평가, 유전자 기능 예측·항생제 내성 분석·진화 연구 적용, 논문 작성, 내외부 공동연구 BERT·GPT 등 트랜스포머 구조 경험, 세균 유전체 데이터 작업 경험, 생물정보학 응용 소프트웨어 개발, 클라우드 컴퓨팅",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Mohammed VI Polytechnic University (UM6P) 컴퓨팅대학 생물정보학 연구실"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "벤",
+          "addressRegion": "",
+          "streetAddress": "Ben Guerir"
+        }
+      },
+      "title": "Mohammed VI Polytechnic University (UM6P) 컴퓨팅대학 생물정보학 연구실 - COLCOM - Postdoctoral Researcher in Genomic Language Models for Bacterial Genomes",
+      "url": "https://jobs.ac.kr/recruit-detail/2000494",
+      "validThrough": "2027-01-01"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-12",
+      "description": "생물정보학·계산생물학 등 관련 분야 실무 경력 또는 석사 학위, Python·R 기반 파이프라인·과학 소프트웨어 개발 경험, 시퀀싱 등 복잡한 생물학 데이터 분석 경험, Linux·HPC 환경, Nextflow·Snakemake 등 워크플로 관리, Git 기반 협업 개발 MAVE(다중 변이 효과 분석) 데이터용 생물정보학 파이프라인 구축·유지, 고처리량 분석 워크플로 실행과 데이터 품질 문제 조사, 정보학 워크스트림 운영·개발 계획 수립, 분석 설계와 결과 해석, 요구사항을 도구와 워크플로로 옮겨 검증·도입 고처리량 시퀀싱·기능유전체학·인간 변이 효과 분석 지식, MAVE 분야 경험",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "The Francis Crick Institute (MAVE Informatics 팀, Wellcome Sanger Institute 연계)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "",
+          "addressLocality": "Hinxton,",
+          "addressRegion": "영국",
+          "streetAddress": "영국 Hinxton, Wellcome Genome Campus (공고 표기: Saffron Walden)"
+        }
+      },
+      "title": "The Francis Crick Institute (MAVE Informatics 팀, Wellcome Sanger Institute 연계) - Senior Bioinformatician | Analysis of Variant Effect",
+      "url": "https://jobs.ac.kr/recruit-detail/2005923",
+      "validThrough": "2027-01-03"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-12",
+      "description": "경력무관, 인공지능·전산학·전산공학 또는 관련 분야 석사·박사 학위 소지자나 졸업 예정자. LLM·에이전트 기반 애플리케이션을 설계하고 구축·배포해 본 경험, LangChain·LangGraph·LlamaIndex 등 프레임워크와 RAG·MCP 기술 스택 AI for Science 멀티 에이전트 시스템 구축, 대화형 생물정보학 분석 에이전트 개발(유전체·전사체 등 오믹스 데이터와 실험 데이터 통합 이해), 도메인 특화 지식·연구 에이전트 고도화, 에이전틱 워크플로 기획·구현 Bioinformatics·cheminformatics 데이터 처리 경험, BioNeMo·AIDDISON·Pharma.ai 등 제약·바이오 특화 소프트웨어 활용, MLOps·LLMOps, ICLR·ICML·NeurIPS·ACL 등 톱티어 학회 게재, AWS 활용",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)히츠 (HITS, AI 신약개발 플랫폼 HyperLab)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "강남구",
+          "addressRegion": "서울특별시",
+          "postalCode": "06134",
+          "streetAddress": "서울 강남구"
+        }
+      },
+      "title": "(주)히츠 (HITS, AI 신약개발 플랫폼 HyperLab) - AI Agent Engineer",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55782485",
+      "validThrough": "2027-01-07"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-12",
+      "description": "통계학·통계유전학·유전학·유전체학·단백질체학·생물정보학 등 관련 분야 박사학위, 대규모 인간 유전체·후생유전체·단백질체 데이터 분석 경험, 대규모 오믹스 연구용 통계 방법 지식, Python·R과 Unix/Linux 활용, GitHub·Snakemake/Nextflow·R Markdown 기반 재현성 있는 코드 작성 혈액 다중오믹스 데이터에서 노출 요인과 질병 위험 요인, 발병 기전 신호를 갈라내는 방법을 개발하고 적용, 인구·임상 코호트의 대규모 오믹스 데이터 분석, 혈액 오믹스 판독값의 기전 발견과 건강 결과 예측 개선, 혈액 바이오마커 개발, 국제 기능유전체 워킹그룹 협업 정신의학·신경과학·면역학 배경(필수 아님), 고차원 임베딩·오믹스 파운데이션 모델 개발·활용 경험",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "The Francis Crick Institute (Wellcome Sanger Institute Healthcare Genomics 프로그램 BioMind Lab 협력)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "",
+          "addressLocality": "Hinxton,",
+          "addressRegion": "영국",
+          "streetAddress": "영국 Hinxton, Wellcome Genome Campus (공고 표기: England)"
+        }
+      },
+      "title": "The Francis Crick Institute (Wellcome Sanger Institute Healthcare Genomics 프로그램 BioMind Lab 협력) - Postdoctoral Fellow - statistical genomics and multiomics of the body-brain interface",
+      "url": "https://jobs.ac.kr/recruit-detail/2001801",
+      "validThrough": "2027-01-10"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-12",
+      "description": "자연과학 분야 학사 학위 또는 이에 준하는 직무 경력과 대학 교육의 조합(4년). 연구 경력은 대학 교육 1년을 경력 1년으로 쳐서 대체 가능 대규모 DNA 데이터셋 생물정보학 분석(야생형·변이형 생쥐 샘플의 RNA 시퀀스 등), R 환경에서 대규모 DNA 데이터 분석, 실험 기록 관리(방법·계산·데이터 그래프·단백질 블롯 이미지·결과 해석), 신규 연구 인력 실험 절차 교육과 발표·연구비 신청서·논문 준비 지원, 연구실 안전 관리와 장비·동물 사용 기록 유지 생물학·수학·컴퓨터과학·데이터과학 학사, RNA-Seq·scRNA-Seq·ChIP-Seq 등 대규모 유전체·전사체·후성유전체 데이터 분석 경험, Linux·R·Python·Slurm 등 고성능 컴퓨팅 경험, Jupyter 노트북 기반 분석 문서화와 파이프라인 개발·테스트",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Texas Tech University Health Sciences Center (MacDonald 연구실)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "러벅",
+          "addressRegion": "텍사스주",
+          "streetAddress": "미국 텍사스주 러벅 (Lubbock)"
+        }
+      },
+      "title": "Texas Tech University Health Sciences Center (MacDonald 연구실) - Medical Research Tech III - Bioinformatics Tech",
+      "url": "https://jobs.ac.kr/recruit-detail/1994720",
+      "validThrough": "2027-01-23"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-12",
+      "description": "대학 학위 및 박사 학위 또는 이에 상응하는 전문 자격, 대학 수준 교육 능력, 우수한 학술 업적과 연구 계획, 제3자 연구비 확보 경험·성과 알고리즘 생물정보학, 머신러닝·AI 기반 생물정보학, 단일세포·시스템생물학 등 현대 생물정보학 연구, 게놈·후성유전체·전사체·단백질체 데이터와 다중오믹스 통합 분석, 제3자 연구비 확보와 공동 연구과제 개발, LMU·TU München 공동 생물정보학 학·석사 과정과 LMU 정보학 과정 강의 머신러닝·AI, 구조생물정보학, 과학 워크플로 시스템 등 분야 전문성",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Ludwig Maximilians Universitaet Muenchen (LMU München) 수리·정보·통계학부"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "",
+          "addressLocality": "바이에른주",
+          "addressRegion": "독일",
+          "streetAddress": "독일 바이에른주 뮌헨"
+        }
+      },
+      "title": "Ludwig Maximilians Universitaet Muenchen (LMU München) 수리·정보·통계학부 - Full Professorship (W3) of Bioinformatics (Chair)",
+      "url": "https://jobs.ac.kr/recruit-detail/2006320",
+      "validThrough": "2027-01-24"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-12",
+      "description": "생물정보학·계산생물학·분자·발생생물학 등 관련 분야 박사학위, 박사 취득 후 7년 이내, 최근 3년간 논문 3편 이상(그중 2편 이상 Web of Science Q1), 공간·단일세포 전사체학 생물정보 분석 경험 단일세포 RNA 시퀀싱·공간 전사체학 데이터 분석과 통합, 치아 발생·재생·복구 과정의 세포·분자 수준 연구, Xenium·Stereo-seq 등 공간 분석 플랫폼 데이터 통합 분석 기법 개발, 실험 생물학자·국제 협력기관 공동연구 발생생물학 관심, 생물학 연구·배경, 생체 내(in vivo) 연구 경험",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Masaryk University 의과대학"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "브르노",
+          "addressRegion": "",
+          "streetAddress": "Brno"
+        }
+      },
+      "title": "Masaryk University 의과대학 - POSTDOC POSITION in Bioinformatics with a Focus on Tooth Regeneration and Repair",
+      "url": "https://jobs.ac.kr/recruit-detail/1993399",
+      "validThrough": "2027-01-31"
     }
   ]
 }

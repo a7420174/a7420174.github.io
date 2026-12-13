@@ -40,7 +40,7 @@
         "address": {
           "@type": "PostalAddress",
           "addressCountry": "US",
-          "addressLocality": "",
+          "addressLocality": "휴스턴",
           "addressRegion": "휴스턴",
           "postalCode": "77030",
           "streetAddress": "미국 휴스턴 (MD Anderson Cancer Center)"
@@ -49,31 +49,6 @@
       "title": "University of Texas MD Anderson Cancer Center — Park Laboratory (Jae-Il Park) - 박사후연구원 (3명)",
       "url": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065878",
       "validThrough": "2027-01-29"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-21",
-      "description": "석사학위 이상, 생명과학·생물정보학·유전학 등 관련 전공, 2026년도 전문연구요원 신규 편입 대상자, 인천 송도 근무 가능 NGS·Array 데이터 분석, 생물정보학 분석 프로그램 개발, 바이오뱅크 정보·보안 관리, 유전정보 자원 데이터 수집과 이력 관리",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)마크로젠"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "연수구",
-          "addressRegion": "인천광역시",
-          "postalCode": "21984",
-          "streetAddress": "송도"
-        }
-      },
-      "title": "(주)마크로젠 - 전문연구요원 (Bioinformatics / BI 분야)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55269188",
-      "validThrough": "2026-12-12"
     },
     {
       "@type": "JobPosting",
@@ -230,31 +205,6 @@
     {
       "@type": "JobPosting",
       "datePosted": "2026-11-28",
-      "description": "박사학위. bioinformatics 또는 computational biology·genomics·오믹스 데이터 분석·생물 서열·구조 분석·의생명 데이터과학·생물 데이터 대상 머신러닝 분야 컴퓨터과학·데이터과학 전공 필수·선택 과목과 MS Bioinformatics 프로그램 과목 강의, 해당 분야 연구",
-      "directApply": false,
-      "employmentType": "OTHER",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "San José State University 컴퓨터과학과"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "US",
-          "addressLocality": "산호세",
-          "addressRegion": "캘리포니아주",
-          "postalCode": "95112",
-          "streetAddress": "미국 캘리포니아주 산호세"
-        }
-      },
-      "title": "San José State University 컴퓨터과학과 - Tenure Track Assistant Professor, Computer Science (Bioinformatics 전공)",
-      "url": "https://jobs.ac.kr/recruit-detail/1995320",
-      "validThrough": "2026-12-12"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-28",
       "description": "경력 1년 이상, 대학원(석사) 이상 OMICS 분석 연구 (세부 직무는 원문 공고 참조)",
       "directApply": false,
       "employmentType": "FULL_TIME",
@@ -379,30 +329,6 @@
     }
   ],
   "Bioinformatics-채용공고-2026년-12월-1주차": [
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-05",
-      "description": "경력 무관, 신입 지원 가능. 대졸(4년제) 이상 보건의료빅데이터 기반 의학통계 분석, NGS 데이터 분석, 공간 전사체 데이터 분석·관리, 이미지 기반 데이터분석 플랫폼 구축 지원, 생명정보분석 코어시스템 구축 지원",
-      "directApply": false,
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "경북대학교병원 생명의학연구원"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "대구중구",
-          "addressRegion": "대구광역시",
-          "streetAddress": "대구 중구 동덕로 130"
-        }
-      },
-      "title": "경북대학교병원 생명의학연구원 - 의학통계·생명정보 분석 연구",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55708397",
-      "validThrough": "2026-12-13"
-    },
     {
       "@type": "JobPosting",
       "datePosted": "2026-12-05",
@@ -543,7 +469,7 @@
         "address": {
           "@type": "PostalAddress",
           "addressCountry": "KR",
-          "addressLocality": "",
+          "addressLocality": "강남구",
           "addressRegion": "서울특별시",
           "streetAddress": "공고 표기: 강남구 언주로 431 삼봉빌딩"
         }

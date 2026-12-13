@@ -135,8 +135,12 @@ def parse_address(loc: str) -> dict:
         addr["streetAddress"] = loc
         # '미국 텍사스주 휴스턴 (...)' 형태에서 주/도시 추출
         parts = [p for p in _re.sub(r"\(.+?\)", "", loc).split() if p != "미국"]
-        addr["addressRegion"] = parts[0] if parts else ""
-        addr["addressLocality"] = parts[1] if len(parts) > 1 else ""
+        state = parts[0] if parts else ""
+        city = parts[1] if len(parts) > 1 else ""
+        # Google JobPosting 은 addressLocality 를 요구한다.
+        # 해외는 city 가 곧 locality, state 는 region 에 둔다.
+        addr["addressLocality"] = city or state
+        addr["addressRegion"] = state
         for (rk, rc), pc in POSTAL_BY_REGION.items():
             if not rk.startswith("US:"):
                 continue
@@ -164,6 +168,7 @@ def parse_address(loc: str) -> dict:
         addr["addressRegion"] = ""
 
     # 시/군/구 → addressLocality
+    # 괄호 밖에 없으면 괄호 안 텍스트에서도 찾는다 (예: "서울 (강남구 언주로 431)")
     tokens = _re.sub(r"\(.+?\)", "", loc).split()
     locality = ""
     for t in tokens:
@@ -171,6 +176,14 @@ def parse_address(loc: str) -> dict:
             locality += t
             if t.endswith("시"):
                 locality += " "
+    if not locality.strip():
+        inner = m.group(1) if m else ""
+        for t in inner.split():
+            if t.endswith(("시", "군", "구")):
+                locality += t
+                if t.endswith("시"):
+                    locality += " "
+                break
     addr["addressLocality"] = locality.strip() or (tokens[1] if len(tokens) > 1 else "")
 
     # 우편번호: 원문에 있으면 그대로, 없으면 지역구 기본 우편번호 사용

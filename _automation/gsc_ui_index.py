@@ -11,7 +11,6 @@
 """
 from __future__ import annotations
 
-import importlib.util
 import json
 import os
 import sys
@@ -20,9 +19,8 @@ import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-spec = importlib.util.spec_from_file_location("g", os.path.join(HERE, "gsc_request_index.py"))
-g = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(g)
+sys.path.insert(0, HERE)
+from cdp_ws import WS, pages, browser_ws, open_tab, close_tab  # noqa: E402
 
 CDP = "http://172.30.112.1:9223"
 SITE = "https://a7420174.github.io/"
@@ -168,7 +166,7 @@ def main() -> int:
         except Exception:
             results = []
 
-    ws = g.WS("/devtools/page/" + gsc_tab()["id"])
+    ws = WS("/devtools/page/" + gsc_tab()["id"])
     ws.call("Runtime.enable")
     ws.call("Page.enable")
     try:

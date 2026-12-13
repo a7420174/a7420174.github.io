@@ -12,3 +12,6 @@ skills-lock.json
 # Python
 __pycache__/
 *.pyc
+
+# GSC 자격증명
+.gsc_creds.json

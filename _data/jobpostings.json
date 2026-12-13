@@ -332,6 +332,30 @@
     {
       "@type": "JobPosting",
       "datePosted": "2026-12-05",
+      "description": "경력 무관, 신입 지원 가능. 대졸(4년제) 이상 보건의료빅데이터 기반 의학통계 분석, NGS 데이터 분석, 공간 전사체 데이터 분석·관리, 이미지 기반 데이터분석 플랫폼 구축 지원, 생명정보분석 코어시스템 구축 지원",
+      "directApply": false,
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "경북대학교병원 생명의학연구원"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "대구중구",
+          "addressRegion": "대구광역시",
+          "streetAddress": "대구 중구 동덕로 130"
+        }
+      },
+      "title": "경북대학교병원 생명의학연구원 - 의학통계·생명정보 분석 연구",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55708397",
+      "validThrough": "2026-12-13"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-05",
       "description": "경력 3~10년, 석사 이상. 생명과학·생물정보학·유전체학·통계학·컴퓨터과학 등 관련 전공. scRNA-seq과 공간전사체 데이터를 모두 실제 프로젝트에서 다뤄 본 경험이 필수이고 R이나 Python으로 분석할 수 있어야 합니다. Seurat·Scanpy 활용 경험도 봅니다 scRNA-seq 데이터 QC·필터링·클러스터링·주석·시각화, 공간전사체 전처리와 QC·spatial 시각화, differential expression·pathway·cell-cell interaction 등 downstream 분석, 고객 맞춤형 분석 리포트 작성, 신규 분석 파이프라인 구축·최적화, bacteria/virus custom probe 기반 분석 전략 검토 박사 학위, Visium·Xenium 등 플랫폼 경험",
       "directApply": false,
       "employmentType": "FULL_TIME",

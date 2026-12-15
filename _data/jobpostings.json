@@ -205,31 +205,6 @@
     {
       "@type": "JobPosting",
       "datePosted": "2026-11-28",
-      "description": "경력 1년 이상, 대학원(석사) 이상 OMICS 분석 연구 (세부 직무는 원문 공고 참조)",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)삼양식품 (미토믹스연구소)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "중구",
-          "addressRegion": "서울특별시",
-          "postalCode": "04555",
-          "streetAddress": "퇴계로 159 삼양라운드스퀘어"
-        }
-      },
-      "title": "(주)삼양식품 (미토믹스연구소) - OMICS 분석 연구원",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50177670",
-      "validThrough": "2026-12-14"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-28",
       "description": "인공지능·컴퓨터공학·생명정보학·화학정보학·약학·의약화학 등 관련 분야 석·박사, ML/DL 모델 개발과 연구 프로젝트 적용 실무 경력 3년 이상, 연구 데이터 파이프라인·MLOps 경험 PyTorch·TensorFlow·DeepChem 기반 AI 신약 발굴·예측 모델 개발, 가상탐색을 통한 신규 후보물질 발굴, 생물정보학·화학정보학 기반 예측 모델 개발·검증, 분자동역학·자유에너지 계산 등 분자 모델링, 연구 데이터 표준화와 AI 분석 플랫폼 구축",
       "directApply": false,
       "employmentType": "FULL_TIME",
@@ -329,30 +304,6 @@
     }
   ],
   "Bioinformatics-채용공고-2026년-12월-1주차": [
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-05",
-      "description": "경력 무관, 신입 지원 가능. 대졸(4년제) 이상 보건의료빅데이터 기반 의학통계 분석, NGS 데이터 분석, 공간 전사체 데이터 분석·관리, 이미지 기반 데이터분석 플랫폼 구축 지원, 생명정보분석 코어시스템 구축 지원",
-      "directApply": false,
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "경북대학교병원 생명의학연구원"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "대구중구",
-          "addressRegion": "대구광역시",
-          "streetAddress": "대구 중구 동덕로 130"
-        }
-      },
-      "title": "경북대학교병원 생명의학연구원 - 의학통계·생명정보 분석 연구",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55708397",
-      "validThrough": "2026-12-13"
-    },
     {
       "@type": "JobPosting",
       "datePosted": "2026-12-05",

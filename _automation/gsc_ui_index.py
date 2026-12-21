@@ -98,10 +98,23 @@ def request_one(ws, url: str) -> str:
     if raw == "NO_INPUT":
         return "NO_INPUT"
     pos = json.loads(raw)
+    # Angular input 은 이전에 입력된 검색어가 남아 있는 경우가 있다.
+    # 값 비우기 → 클릭 → 입력 순으로 해야 전체 URL 이 정확히 들어간다.
+    ws.evaluate("""
+(() => {
+  const i=[...document.querySelectorAll('input')].find(x=>((x.getAttribute('aria-label')||'')).includes('URL 검사'));
+  if (!i) return 0;
+  const setter=Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set;
+  setter.call(i,'');
+  i.dispatchEvent(new Event('input',{bubbles:true}));
+  return 1;
+})()
+""")
+    time.sleep(0.5)
     click_at(ws, pos["x"], pos["y"])
-    time.sleep(0.8)
+    time.sleep(0.6)
     ws.call("Input.insertText", {"text": url})
-    time.sleep(0.8)
+    time.sleep(1.0)
     ws.call("Input.dispatchKeyEvent", {
         "type": "keyDown", "key": "Enter", "code": "Enter", "windowsVirtualKeyCode": 13})
     ws.call("Input.dispatchKeyEvent", {

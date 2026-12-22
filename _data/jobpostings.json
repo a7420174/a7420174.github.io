@@ -53,31 +53,6 @@
     {
       "@type": "JobPosting",
       "datePosted": "2026-11-21",
-      "description": "석사 이상, 관련 분야 업무 경력자, 생물·컴퓨터·통계·이론화학·물리 분야 지원 가능 임상 암 조직의 다중 유전체 및 single cell sequencing 분석, Cancer Genomics·Bioinformatics 분석, 유전체 데이터의 수학적·통계적 모델링",
-      "directApply": false,
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "국립암센터"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "고양시 일산동구",
-          "addressRegion": "경기도",
-          "postalCode": "10355",
-          "streetAddress": "국립암센터"
-        }
-      },
-      "title": "국립암센터 - 박사후 연구원 (유전체·생물정보학·single cell sequencing·통계 모델링 분야)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55341143",
-      "validThrough": "2026-12-19"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-21",
       "description": "박사 졸업(예정자 가능), 신입·경력 무관, 관련 전공자, 영어능통자 우대 컴퓨테이셔널 바이올로지 연구 (AI·바이오 융합 신약개발 관점)",
       "directApply": false,
       "employmentType": "FULL_TIME",

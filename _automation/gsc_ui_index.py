@@ -107,19 +107,59 @@ def request_one(ws, url: str) -> str:
   const setter=Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,'value').set;
   setter.call(i,'');
   i.dispatchEvent(new Event('input',{bubbles:true}));
+  // 클릭 좌표가 빗나가면 포커스가 잡히지 않아 insertText 가 유실된다(2026-12-23 수정).
+  i.focus();
   return 1;
 })()
 """)
     time.sleep(0.5)
     click_at(ws, pos["x"], pos["y"])
-    time.sleep(0.6)
+    time.sleep(0.8)
     ws.call("Input.insertText", {"text": url})
-    time.sleep(1.0)
-    ws.call("Input.dispatchKeyEvent", {
-        "type": "keyDown", "key": "Enter", "code": "Enter", "windowsVirtualKeyCode": 13})
-    ws.call("Input.dispatchKeyEvent", {
-        "type": "keyUp", "key": "Enter", "code": "Enter", "windowsVirtualKeyCode": 13})
-    time.sleep(9)
+    time.sleep(1.2)
+    if not (ws.evaluate("""
+(()=>{const i=[...document.querySelectorAll('input')].find(
+  x=>((x.getAttribute('aria-label')||'')+' '+(x.placeholder||'')).includes('URL 검사'));
+  return i ? (i.value||'').trim().length : -1;})()
+""") or 0) > 0:
+        ws.evaluate("""(()=>{const i=[...document.querySelectorAll('input')].find(
+  x=>((x.getAttribute('aria-label')||'')+' '+(x.placeholder||'')).includes('URL 검사'));
+  if (i) i.focus(); return 1;})()""")
+        ws.call("Input.insertText", {"text": url})
+        time.sleep(1.2)
+
+    # Enter 전달: DOM KeyboardEvent 를 먼저 시도한다(2026-12-23 재수정).
+    # CDP Enter 를 먼저 보내면 Angular 가 입력창을 비워버려서, 뒤따르는 DOM Enter 가
+    # 빈 문자열에 걸려 아무 일도 일어나지 않는다(TIMEOUT_NO_BUTTON 의 원인).
+    dom_enter = """
+(() => {
+  const i = [...document.querySelectorAll('input')].find(
+    x => ((x.getAttribute('aria-label') || '') + ' ' + (x.placeholder || '')).includes('URL 검사'));
+  if (!i) return 0;
+  if (!(i.value || '').trim()) return 2;
+  i.focus();
+  for (const t of ['keydown','keypress','keyup']) {
+    i.dispatchEvent(new KeyboardEvent(t, {key:'Enter', code:'Enter',
+      keyCode:13, which:13, bubbles:true, cancelable:true}));
+  }
+  return 1;
+})()
+"""
+    ws.evaluate(dom_enter)
+    time.sleep(4)
+    if "search-console/inspect" not in (ws.evaluate("location.href") or ""):
+        # 값이 살아있는 상태에서 CDP Enter 를 보조 수단으로 사용
+        ws.call("Input.dispatchKeyEvent", {
+            "type": "keyDown", "key": "Enter", "code": "Enter", "windowsVirtualKeyCode": 13})
+        ws.call("Input.dispatchKeyEvent", {
+            "type": "keyUp", "key": "Enter", "code": "Enter", "windowsVirtualKeyCode": 13})
+        time.sleep(3)
+    if "search-console/inspect" not in (ws.evaluate("location.href") or ""):
+        ws.call("Input.insertText", {"text": url})
+        time.sleep(1.0)
+        ws.evaluate(dom_enter)
+        time.sleep(4)
+    time.sleep(6)
 
     # 3) 요청 색인 버튼 대기
     deadline = time.time() + 70

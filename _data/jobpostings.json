@@ -307,54 +307,6 @@
     {
       "@type": "JobPosting",
       "datePosted": "2026-12-12",
-      "description": "경력 1~15년, 석사 이상. AI·컴퓨터공학·화학정보학·생물정보학·계산화학 등 관련 전공. AI/ML 또는 딥러닝 모델 연구·개발 경험, Python·PyTorch 활용 능력 AI/ML로 신약 후보물질을 발굴하고 분자설계 모델을 연구, Molecular Property·Binding Affinity 예측 모델 개발, GNN·Transformer·생성형 AI로 분자설계 알고리즘, Protein-Ligand Interaction 및 분자구조 예측, Virtual Screening·Hit Discovery·Lead Optimization 제약사·AI 신약개발 바이오텍 R&D 경력, Molecular Generation·Diffusion Model·Structure Prediction 연구, RDKit·DeepChem·PyTorch Geometric 활용",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)스카우트 (제약·바이오 전문 서치펌, 딥테크 고객사 포지션)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "강남구",
-          "addressRegion": "서울특별시",
-          "streetAddress": "공고 표기: 강남구 언주로 431 삼봉빌딩"
-        }
-      },
-      "title": "(주)스카우트 (제약·바이오 전문 서치펌, 딥테크 고객사 포지션) - AI Drug Discovery Research Scientist (~수석급, 1명)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55779963",
-      "validThrough": "2026-12-23"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-12",
-      "description": "생물정보학·컴퓨터과학·이론화학 등 관련 분야 박사학위, Python 및 C/C++ 프로그래밍 능력, RNA 구조·생물정보학 전문성, 국제 학술지 게재 실적 RNA 구조 및 생물정보학 분야 독자 연구 프로파일 구축, 상위 학술지 논문 게재와 학회 발표, 연구비 신청 참여, 학과 강의 담당, ViennaRNA Package 소프트웨어 개발·유지보수 ViennaRNA 소프트웨어 패키지 활용 경험",
-      "directApply": false,
-      "employmentType": "OTHER",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "University of Vienna 화학부 이론화학과 (Ivo Hofacker 연구팀)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "빈",
-          "addressRegion": "",
-          "streetAddress": "오스트리아 빈"
-        }
-      },
-      "title": "University of Vienna 화학부 이론화학과 (Ivo Hofacker 연구팀) - University Assistant Post Doc - RNA Bioinformatics",
-      "url": "https://jobs.ac.kr/recruit-detail/2006302",
-      "validThrough": "2026-12-24"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-12",
       "description": "생물정보학·계산생물학·컴퓨터과학·유전체학 등 관련 분야 박사학위, 딥러닝·자연어처리 배경, Python 및 TensorFlow·PyTorch 활용, 생물정보학 도구와 유전체 데이터 분석 경험 트랜스포머 기반 세균 유전체 언어 모델 개발·구현, 대규모 세균 유전체 데이터 학습·평가, 유전자 기능 예측·항생제 내성 분석·진화 연구 적용, 논문 작성, 내외부 공동연구 BERT·GPT 등 트랜스포머 구조 경험, 세균 유전체 데이터 작업 경험, 생물정보학 응용 소프트웨어 개발, 클라우드 컴퓨팅",
       "directApply": false,
       "employmentType": "OTHER",
@@ -523,126 +475,6 @@
     }
   ],
   "Bioinformatics-채용공고-2026년-12월-3주차": [
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-19",
-      "description": "생물정보학·컴퓨터과학·인공지능·계산생물학·시스템생물학·응용수학·통계학 등 관련 분야 박사학위(고용 시작 전 취득). 독립적 연구 수행 능력과 연구 성과에 대한 실질적 개인 기여 입증. 비영상 생물·의료 데이터에 대한 머신러닝·딥러닝 전문성, 계산 방법·모델·소프트웨어의 개발·검증·문서화 경험, Python 또는 R 활용 능력 다중모달 생물·보건 데이터를 위한 머신러닝·딥러닝 방법 개발·적용·평가. 분자·세포 측정값을 조직·장기·개인 수준과 통합하는 기계론적·하이브리드 AI 모델 개발. 화학물질·약물 교란에 대한 생물학적 반응을 시뮬레이션하는 가상세포·디지털 조직 등 맥락 특화 모델 구축. 네트워크·인과·확률 기반 접근으로 초기 분자 교란과 고수준 생물학적 결과를 연결. 논문 게재, 국제 발표, 연구 제안서 작성과 학생 지도 분자·단일세포·다중오믹스 데이터 기반 파운데이션 모델 경험. PyTorch·JAX·TensorFlow 경험. 기계론적·인과·확률·대사망 모델링 경험. 디지털 트윈·가상세포·환자 특화 모델 경험. 전사체·후성유전체·단백질체·대사체·임상·노출 데이터 통합 경험",
-      "directApply": false,
-      "employmentType": "OTHER",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Tampere University 의학·보건기술대학 FHAIVE 연구팀"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "탐페레",
-          "addressRegion": "",
-          "streetAddress": "Kauppi 캠퍼스"
-        }
-      },
-      "title": "Tampere University 의학·보건기술대학 FHAIVE 연구팀 - Postdoctoral Research Fellow — AI and Mechanistic Modelling of Biological Responses",
-      "url": "https://jobs.ac.kr/recruit-detail/2000518",
-      "validThrough": "2026-12-22"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-19",
-      "description": "생물정보학·계산생물학·데이터 과학 박사 학위 선호. 최소 석사 + 6년 또는 박사 + 2년 경력. 장단문 시퀀싱, RNA-seq, ATAC-seq, ChIP-seq/CUT&RUN, Hi-C, DNA 메틸화, 단일세포/단일핵 RNA-seq, 공간 전사체, 정량 단백질체 등 데이터 분석 경험. R·Python과 HPC 환경, nextflow·snakemake·git 활용, 데이터 통합·표준화 역량 소아 악성 뇌종양 환자의 벌크·단일세포·공간 다중오믹스 데이터에 머신러닝과 대규모 다중모달 데이터 통합 적용. 분석 파이프라인 설계·개발·개선·운영과 프로젝트 관리. 연구자와 외부 협력기관에 분석 및 결과 전달. 데이터베이스 구축·유지와 분석 프로그램 개발, SOP·교육 자료 마련 암 유전체학·후성유전체학·단일세포·공간 오믹스 분야 번역 연구 논문 실적. 임상·다학제 팀 협업 경험과 발표·의사소통 능력",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "St. Jude Children's Research Hospital 신경생물학·뇌종양 프로그램(NBTP)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "US",
-          "addressLocality": "멤피스",
-          "addressRegion": "테네시주",
-          "streetAddress": "미국 테네시주 멤피스"
-        }
-      },
-      "title": "St. Jude Children's Research Hospital 신경생물학·뇌종양 프로그램(NBTP) - Senior Bioinformatics Research Scientist / Bioinformatics Research Scientist (Neurobiology and Brain)",
-      "url": "https://jobs.ac.kr/recruit-detail/1966507",
-      "validThrough": "2026-12-23"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-19",
-      "description": "컴퓨터공학이나 생물정보학 분야 학위(박사 또는 석사)를 가진 분. 기계학습·딥러닝 방법을 이해하고 최적 수송(optimal transport) 이론과 계산적 응용에 대한 지식을 갖춰야 합니다. 계산생물학·생물정보학·생의학 데이터 분석 경험과 단일세포 및 다중모달 데이터 분석·통합 경험도 필요합니다 최적 수송과 딥러닝 기반 계산 모델 개발. 다중 생물학적 규모의 다중모달 단일세포 데이터 통합·분석. 질병 상태 관련 분자·세포 마커 식별·예측. 심장·신장·골수 질병 단일세포 아틀라스에 모델 적용. 유전자 발현·조직학·세포 형태계측 데이터 통합 scRNA-seq 및 관련 분석 방법 경험. PyTorch 또는 TensorFlow 경험. 생의학 영상·조직학·세포 형태계측 분석 경험. 분자생물학·세포생물학·질병 기전 지식",
-      "directApply": false,
-      "employmentType": "OTHER",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "RWTH Aachen University 대학병원 전산유전체학 연구소 (Institute for Computational Genomics), DFG 과제"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "",
-          "addressLocality": "노르트라인베스트팔렌주",
-          "addressRegion": "독일",
-          "streetAddress": "독일 노르트라인베스트팔렌주 아헨"
-        }
-      },
-      "title": "RWTH Aachen University 대학병원 전산유전체학 연구소 (Institute for Computational Genomics), DFG 과제 - Postdoctoral or PhD position (f/m/d) in algorithms for the analysis of multiscale and multimodal single-cell disease atlases",
-      "url": "https://jobs.ac.kr/recruit-detail/2004314",
-      "validThrough": "2026-12-25"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-19",
-      "description": "박사 학위(Ph.D., M.D., D.O. 또는 이에 준하는 해외 학위). R 프로그래밍과 유전체 데이터 바이오마커 분석용 코딩 능숙. 대용량 데이터셋 처리·분석 경험. 생물통계학 배경. 정규 교수직 보유자, 동시 박사후 임용·학위 과정 등록자는 지원 불가 유전체 데이터를 이용한 바이오마커 분석 코딩. 대용량 데이터셋 처리·분석. 후성유전 바이오마커 개발·검증 참여(우대) 후성유전 바이오마커 개발 및 검증 경험",
-      "directApply": false,
-      "employmentType": "OTHER",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Johns Hopkins University School of Medicine, Department of Medicine, Gastroenterology"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "US",
-          "addressLocality": "볼티모어",
-          "addressRegion": "메릴랜드주",
-          "streetAddress": "미국 메릴랜드주 볼티모어 (Baltimore, MD 21222)"
-        }
-      },
-      "title": "Johns Hopkins University School of Medicine, Department of Medicine, Gastroenterology - Postdoctoral Research Fellow – Bioinformatics",
-      "url": "https://jobs.ac.kr/recruit-detail/1967538",
-      "validThrough": "2026-12-25"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-19",
-      "description": "고등학교 졸업 이상 학력. 실험실 경력은 최소 2년이 필요하며 학생 연구 경력도 인정되고 관련 이공계 학사 학위가 있으면 경력으로 대체할 수 있습니다. Python 프로그래밍, LLM 개발, 생물정보학 파이프라인 개발, 소프트웨어 개발, 클라우드 컴퓨팅 역량을 갖춰야 합니다 LLM 기반 생물정보학 파이프라인 개발·평가. LLM과 생물정보학 도구·클라우드 자원 연동. Python 소프트웨어와 재사용 가능한 파이프라인 구성요소 작성·테스트·디버깅·유지보수. 워크플로 문서화, 산출물 품질 평가, 연구팀 대상 결과 공유 생물정보학·컴퓨터과학 또는 관련 분야 박사(PhD)",
-      "directApply": false,
-      "employmentType": "PART_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Virginia Commonwealth University School of Medicine, Cellular, Molecular and Genetic Medicine"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "US",
-          "addressLocality": "리치먼드",
-          "addressRegion": "버지니아주",
-          "streetAddress": "미국 버지니아주 리치먼드 MCV 메인 캠퍼스 (전일 현장 근무)"
-        }
-      },
-      "title": "Virginia Commonwealth University School of Medicine, Cellular, Molecular and Genetic Medicine - Bioinformatics Research Associate",
-      "url": "https://jobs.ac.kr/recruit-detail/1967634",
-      "validThrough": "2026-12-25"
-    },
     {
       "@type": "JobPosting",
       "datePosted": "2026-12-19",
@@ -1007,6 +839,275 @@
       "title": "ETH Zurich 농업과학연구소 동물유전체학 그룹 (Hubert Pausch) - Postdoctoral Researcher in Computational Biology and Animal Genomics",
       "url": "https://jobs.ac.kr/recruit-detail/2005989",
       "validThrough": "2027-01-15"
+    }
+  ],
+  "Bioinformatics-채용공고-2026년-12월-4주차": [
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "경력·학력 무관. ChatGPT·Gemini·Claude 같은 생성형 모델을 자주 써 봤고 머신러닝 기본 이론을 이해하며 Python으로 데이터 분석·전처리를 해 본 분. 통계적 검증 방법을 써 본 경험 AI 기반 신약개발 연구. 머신러닝·딥러닝 모델과 Python 분석을 의약·바이오 데이터에 적용 딥러닝 프레임워크 활용 가능자. 의약·바이오 데이터 경험. 논문 구현·재현 경험. 클라우드 환경 활용. Agentic AI에 대한 이해",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)비엔제이바이오파마 (인천 연수구 송도 바이오 클러스터)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "연수구",
+          "addressRegion": "인천광역시",
+          "postalCode": "21984",
+          "streetAddress": "인천 연수구 송도미래로 30"
+        }
+      },
+      "title": "(주)비엔제이바이오파마 (인천 연수구 송도 바이오 클러스터) - AI 신약개발 연구원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55739518",
+      "validThrough": "2027-01-02"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "계산유전체학 또는 생물정보학 분야 박사후 연구 경력. 유전체학 석사 수준 연구 프로젝트 지도 경험 생물정보학 및 유전체 의학 석사(MRes, MSc) 프로그램 개발 지원. 유전체학 분야 석사 수준 연구 프로젝트 지도",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Aston University 의과대학 (Aston Medical School)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "",
+          "addressLocality": "버밍엄",
+          "addressRegion": "영국",
+          "streetAddress": "영국 버밍엄 (본캠퍼스)"
+        }
+      },
+      "title": "Aston University 의과대학 (Aston Medical School) - Teaching Associate in Genomics/Bioinformatics",
+      "url": "https://jobs.ac.kr/recruit-detail/2007202",
+      "validThrough": "2027-01-04"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "경력 무관, 신입 지원 가능. 생물정보학 전공 석사 이상(졸업 예정자 지원 가능). NGS 데이터 연구 경험 패널 기반 NGS·WGS·WES·WTS와 메타데이터 등 유전체 사업 관리·운영 지원. NGS 패널 유전체 데이터 관리(MAF, NGS 리포트). VCF·MAF 멀티오믹스 데이터 분석 — VCF to MAF 변환, 참조유전체 서열 lift-over, 체세포·생식세포 변이 주석, 논문 작성. 유전체·오믹스 데이터의 정제와 DB화 생물정보학 전공 석사. R·Python·Linux 사용 가능자. WGS·WES·Targeted seq 데이터 연구 경험",
+      "directApply": false,
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "국립암센터 암빅데이터센터 데이터구축팀"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "고양시 일산동구",
+          "addressRegion": "경기도",
+          "postalCode": "10355",
+          "streetAddress": "경기 고양시 일산동구 일산로 323"
+        }
+      },
+      "title": "국립암센터 암빅데이터센터 데이터구축팀 - 과제연구원 (생물정보학, 00명)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55888643",
+      "validThrough": "2027-01-06"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "생물정보학·소프트웨어 공학·생물통계학·응용수학 등 관련 분야 박사. 소프트웨어 공학 모범 사례를 따르는 복잡한 생물정보학 소프트웨어·파이프라인·프레임워크 구축 경험. Python 또는 R 전문 프로그래밍 능력. CRAN·Bioconductor·PyPI 배포용 패키지 구축 경험. WDL 또는 Nextflow로 워크플로를 구축·유지한 경험 확장 가능한 생물정보학 소프트웨어와 유전체·전사체·단백질체·단일세포·공간 다중오믹스·영상 데이터 분석 파이프라인 개발·최적화·배포. 클라우드 기반 신뢰 연구 환경에서 데이터 분석 프로젝트 수행과 새 계산 방법 개발. 기존 코드·워크플로 개선과 재현 가능한 소프트웨어 공학 관행 확산. 생물정보학자·연구자·데이터 관리자·클라우드 엔지니어와 협업, 기술 리더십·멘토링",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "University of Oxford, Oxford-GSK 분자·계산의학 연구소 (Institute of Molecular & Computational Medicine)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "",
+          "addressLocality": "옥스퍼드,",
+          "addressRegion": "영국",
+          "streetAddress": "영국 옥스퍼드, Building for Genomic Medicine"
+        }
+      },
+      "title": "University of Oxford, Oxford-GSK 분자·계산의학 연구소 (Institute of Molecular & Computational Medicine) - Senior Bioinformatics Research Software Engineer",
+      "url": "https://jobs.ac.kr/recruit-detail/2010986",
+      "validThrough": "2027-01-11"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "SCQF 8단계 또는 이에 준하는 생물정보학·계산생물학·생물·컴퓨팅 관련 학위. 전사체 데이터 분석 경험. Python 또는 R 프로그래밍 능력과 Unix/Linux 경험. 7급 임용 시 SCQF 9단계 학위와 오믹스 데이터 분석의 이론·실무 지식 10x Genomics Xenium 플랫폼 등 공간 전사체 데이터의 처리·품질관리·분석. 활막 생검 연구 데이터 탐색·분석과 임상적 해석. 연구실 회의·진행 보고서·운영위원회 발표, 출판용 도표와 논문 집필 지원 석사 학위 또는 박사 과정 수료·학위. 단일세포 전사체 시퀀싱과 면역학 지식. 객체지향 프로그래밍, Linux·클라우드 시스템 관리 경험. 7급은 제1저자 논문 실적",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "University of Glasgow, Stefan Siebert·Carl Goodyear 연구 프로그램"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "",
+          "addressLocality": "글래스고",
+          "addressRegion": "영국",
+          "streetAddress": "영국 글래스고"
+        }
+      },
+      "title": "University of Glasgow, Stefan Siebert·Carl Goodyear 연구 프로그램 - Bioinformatician (Grade 6/7)",
+      "url": "https://jobs.ac.kr/recruit-detail/2011023",
+      "validThrough": "2027-01-13"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "생물정보학 분야의 국제적으로 인정받는 연구 실적. 박사 학위와 교수 적격성(§ 47 LHG). 생물학 또는 약학 분야 연구 중점 시스템생물학·생물정보학 방법을 이용한 생물학적 문제 연구. AI 기반 도구(agentic coding 포함)를 활용한 연구. 전사체·단백질체·대사체 분석. 연구 중점 분야 'Stress Response and Resilience of Biological Systems' 공동연구와 학제 간 협력",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Ulm University 자연과학부 제약생명공학연구소 (Institute of Pharmaceutical Biotechnology)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "",
+          "addressLocality": "바덴뷔르템베르크주",
+          "addressRegion": "독일",
+          "streetAddress": "독일 바덴뷔르템베르크주 울름"
+        }
+      },
+      "title": "Ulm University 자연과학부 제약생명공학연구소 (Institute of Pharmaceutical Biotechnology) - W3-Professorship for Bioinformatics (m/f/d)",
+      "url": "https://jobs.ac.kr/recruit-detail/2010550",
+      "validThrough": "2027-01-14"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "생물정보학 또는 관련 분야 박사 학위. 고등교육 교수 자격과 생물정보학 연구·교육 경력. 국내외 연구 실적과 연구비 수주 성과. R 및/또는 Python 프로그래밍, 우수한 영어 의사소통 독창적인 생물정보학 연구와 학술적 위상 구축. 주요 연구과제 PI·Co-I 수행과 연구비 신청·관리. 고영향 논문·학회 발표. 연구팀과 초기 경력 연구자 멘토링. 학부·대학원 교육과정 개발과 강의 유전체학·오믹스·시스템생물학·화학정보학·생물·보건 AI 및 디지털 트윈 전문 지식. AI 기반 모델링 경험",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "University of Nottingham Ningbo China, 보건생명과학대학원 (School of Health and Life Sciences)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "",
+          "addressLocality": "닝보",
+          "addressRegion": "중국",
+          "streetAddress": "중국 닝보"
+        }
+      },
+      "title": "University of Nottingham Ningbo China, 보건생명과학대학원 (School of Health and Life Sciences) - Assistant / Associate Professor in Bioinformatics (x2 posts)",
+      "url": "https://jobs.ac.kr/recruit-detail/2016026",
+      "validThrough": "2027-01-31"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "박사 학위 또는 이와 동등한 학술 역량. 고등교육 교수법 교육 5주 이수(특별 사유 시 2년 내). 독립적이고 국제 수준의 연구 실적. 신규 계산 방법론·모델 개발 역량. 강의 기획·실행과 학생 평가 경험 대규모·복합 생물의학 데이터 분석을 위한 새 계산 방법론과 확장 가능한 모델 개발. 머신러닝·AI·통계 모델링 기반 연구 프로그램 수립. 실험·임상 연구팀과 협업. 학부·대학원·박사과정 강의와 교육과정 개발, 학부 논문과 박사과정 학생·박사후연구원 지도 연구책임자(PI) 경력. 국내외 연구 협력 주도 경험. 학제 간 협업과 학계 외부 이해관계자 연계. 리더십·행정 역량",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Lund University 의과대학 (의학검사학과 ILM·전이의학과 ITM·말뫼 임상과학과 IKVM 중 배정)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "룬드",
+          "addressRegion": "",
+          "streetAddress": "Skåne län"
+        }
+      },
+      "title": "Lund University 의과대학 (의학검사학과 ILM·전이의학과 ITM·말뫼 임상과학과 IKVM 중 배정) - Senior Lecturer in Medical Bioinformatics with a Specialization in Computational Biology",
+      "url": "https://jobs.ac.kr/recruit-detail/2014996",
+      "validThrough": "2027-01-31"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "생물정보학·분자생물학·계산생물학 또는 유사 분야 박사. 바이러스 유전체학·생물정보학 연구 또는 실무 경력. 바이러스 분류학·비교유전체학·진화 과정 이해. NCBI 자원과 도구에 대한 이해, 팀 리딩·목표 설정·성과 지표 활용 경험 바이러스 서열 데이터 큐레이션과 생물정보학 도구·데이터 전달 워크플로를 담당하는 다분야 팀 리드. 제품 비전·목표·사용자 요구에 맞춘 전략 로드맵 수립. 애자일 환경에서 제품팀 우선순위 설정. 사용자 리서치와 데이터 분석으로 제품 요구사항 도출. 연구자·공중보건 전문가 등 이해관계자와 협력",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "National Institutes of Health (NIH) 국립의학도서관(NLM) 산하 국립생물공학정보센터(NCBI) 정보공학부(IEB)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "US",
+          "addressLocality": "베데스다,",
+          "addressRegion": "메릴랜드주",
+          "streetAddress": "미국 메릴랜드주 베데스다, NIH 캠퍼스"
+        }
+      },
+      "title": "National Institutes of Health (NIH) 국립의학도서관(NLM) 산하 국립생물공학정보센터(NCBI) 정보공학부(IEB) - Virus Bioinformatics Lead, Sequence Plus (SeqPlus) Staff Scientist 1",
+      "url": "https://jobs.ac.kr/recruit-detail/1989711",
+      "validThrough": "2027-02-16"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "계산생물학 등 관련 분야 박사 학위(지원 마감일까지 취득). 박사후 연구 경력 최소 2년. 전통적 경계를 넘나드는 연구 역량. 영어 유창성 계산생물학 분야 고품질 연구와 성과 발표. 생화학·분자생물학과 기존 연구 그룹과 시너지를 내는 장기 연구 프로그램 추진. DIAS의 학제 간 연구·대화 활동 참여. 외부 연구비 확보를 위한 연구 기획과 연구 성과 확산 외부 연구비 신청 경험. 강한 국제 연구 네트워크. 학제 간 협업 경험",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "University of Southern Denmark (SDU) 덴마크고등연구소(DIAS)·생화학·분자생물학과"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "오덴세",
+          "addressRegion": "",
+          "streetAddress": "Odense"
+        }
+      },
+      "title": "University of Southern Denmark (SDU) 덴마크고등연구소(DIAS)·생화학·분자생물학과 - DIAS Fellow in Computational Biology, Assistant Professor (Danish tenure track)",
+      "url": "https://jobs.ac.kr/recruit-detail/1996679",
+      "validThrough": "2027-02-25"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2026-12-26",
+      "description": "학력 무관. 자체 연구팀에서 AI 도구로 뇌질환 연구를 수행할 분 자체 Foundation Model·Medical World Model·Knowledge Graph를 쓰는 AI 뇌과학자 \"NOE\"를 개발·운영. NOE와 여러 AI 도구로 뇌질환 연구를 수행하고 연구 자산을 발굴. 포지션별 세부 업무와 자격은 회사 모집정보 페이지에 있습니다",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)리소리우스 (AI for Science, 뇌질환 연구)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "종로구",
+          "addressRegion": "서울특별시",
+          "postalCode": "03055",
+          "streetAddress": "서울 종로구 대학로 116"
+        }
+      },
+      "title": "(주)리소리우스 (AI for Science, 뇌질환 연구) - 뇌질환 AI 연구 Scientist·Research Engineer",
+      "url": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10071426",
+      "validThrough": "2027-03-04"
     }
   ]
 }

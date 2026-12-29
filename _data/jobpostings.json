@@ -53,31 +53,6 @@
     {
       "@type": "JobPosting",
       "datePosted": "2026-11-21",
-      "description": "박사 졸업(예정자 가능), 신입·경력 무관, 관련 전공자, 영어능통자 우대 컴퓨테이셔널 바이올로지 연구 (AI·바이오 융합 신약개발 관점)",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(재)목암생명과학연구소"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "서초구",
-          "addressRegion": "서울특별시",
-          "postalCode": "06611",
-          "streetAddress": "강남대로41길"
-        }
-      },
-      "title": "(재)목암생명과학연구소 - Computational Biology 연구원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55425440",
-      "validThrough": "2026-12-28"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-21",
       "description": "석사 이상, 경력 3~8년, 질량분석 데이터 처리·정량·QC 경험, 단백질-약물 활성 예측 모델링 경험 우대 HRMS 질량분석 데이터 처리·정량·QC와 통계 분석, 약물 처리에 따른 단백질 변화 분석과 타깃 후보 도출, 실험 설계 단계 참여, 단백질-약물 활성 예측 모델 개발·고도화와 벤치마크 설계, 바이오메디컬 데이터베이스 통합 분석과 데이터 플랫폼 운영",
       "directApply": false,
       "employmentType": "FULL_TIME",
@@ -130,56 +105,6 @@
     {
       "@type": "JobPosting",
       "datePosted": "2026-11-28",
-      "description": "경력 1년 이상, 생물정보학·전산생물학·생명과학·통계학·컴퓨터공학 등 관련 분야 석사 이상 또는 이에 준하는 연구 경험. Python·R 분석, Bioconductor·Pandas 활용, Linux/Unix CLI, ML/AI 기반 생물 데이터 분석 경험 DepMap·TCGA·GTEx 같은 공공 데이터베이스와 사내 전사체 등 오믹스 데이터 통계 분석, pathway/network 해석을 통한 신약 타깃·바이오마커 가설 도출, Bulk·single-cell RNA-seq와 phenotypic screening 데이터 통합 분석, 재현 가능한 bioinformatics workflow 구축·관리 타깃 발굴·바이오마커 연구 경험, multi-omics 통합 분석, systems biology 기반 network 해석, Git 기반 workflow 관리, 클라우드 컴퓨팅",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)오스코텍 (기반기술팀)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "성남시 분당구",
-          "addressRegion": "경기도",
-          "postalCode": "13494",
-          "streetAddress": "대왕판교로 700"
-        }
-      },
-      "title": "(주)오스코텍 (기반기술팀) - Bioinformatics Scientist (1명)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55681003",
-      "validThrough": "2026-12-26"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-28",
-      "description": "박사학위(전공 무관). AI·빅데이터 관련 연구업적 3편 이상 또는 연구개발 경력 5년 이상 중 하나 이상 충족 AI 기반 drug target discovery, AI 기반 drug repurposing(약물 적응증 탐색), 바이오 빅데이터 분석과 질환-유전자-약물 연관성 탐색, LLM·AI Agent를 활용한 생명과학 연구 자동화, 최신 AI·Bioinformatics 기술 적용 Bioinformatics·Computational Biology·Systems Biology 연구 경험, 유전체·전사체·단일세포 데이터 분석, 머신러닝·딥러닝 활용 연구, Python 분석",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)아론티어 (Arontier)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "서초구",
-          "addressRegion": "서울특별시",
-          "postalCode": "06611",
-          "streetAddress": "강남대로 241"
-        }
-      },
-      "title": "(주)아론티어 (Arontier) - Bioinformatics Research Scientist",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55693190",
-      "validThrough": "2026-12-27"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-28",
       "description": "생물정보학·생명과학·컴퓨터공학 등 관련 분야 학사 이상, Python 기반 데이터 분석·프로그래밍 역량, NGS 유전체 데이터 분석과 파이프라인 개발 실무 경험, Linux/Unix 환경 및 분석 도구 이해 액체 생검 NGS 데이터에서 위양성·노이즈를 줄이고 극미량 변이를 잡아내는 고감도 분석 알고리즘 개발, 분석 파이프라인 구축과 연구·서비스·임상 부서 협업을 통한 제품화, 유전체 데이터 기반 임상 보고서 작성과 기술 지원 액체생검 기반 CGP 제품·분석 알고리즘 개발 경험, ML/AI를 활용한 임상 진단용 바이오마커·알고리즘 개발 경험",
       "directApply": false,
       "employmentType": "FULL_TIME",
@@ -204,31 +129,6 @@
     }
   ],
   "Bioinformatics-채용공고-2026년-12월-1주차": [
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-05",
-      "description": "석사 이상. 2026년 석사 이상 졸업자 또는 2027년 2월 졸업예정자 필수. 생명정보·생명과학·통계·컴퓨터 등 관련 전공. Python으로 분석 코드를 직접 작성할 수 있고 머신러닝·딥러닝 모델을 만들어 본 경험 AI로 유전체·단백체·대사체 데이터를 정리하고 분석, 머신러닝·딥러닝 기반 바이오마커 발굴 연구, AI 기반 Bioinformatics 분석 파이프라인 개발, 병원·제약사와 함께하는 연구과제 지원 AI 바이오마커 발굴·질병 예측 모델 연구, pathway·네트워크 분석, LLM·AI Agent 연구 활용",
-      "directApply": false,
-      "employmentType": "OTHER",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)셀키에이아이 (Cellkey AI)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "서초구",
-          "addressRegion": "서울특별시",
-          "postalCode": "06611",
-          "streetAddress": "강남·관악·동작·성동, 경기 과천·광명·성남·안산 중 선택"
-        }
-      },
-      "title": "(주)셀키에이아이 (Cellkey AI) - Bioinformatics AI 연구원 (전문연구요원, 신입)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55404238",
-      "validThrough": "2026-12-26"
-    },
     {
       "@type": "JobPosting",
       "datePosted": "2026-12-05",

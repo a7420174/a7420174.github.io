@@ -200,9 +200,50 @@ def request_one(ws, url: str) -> str:
     return "TIMEOUT_NO_BUTTON"
 
 
+def already_requested() -> set[str]:
+    """이미 한 번이라도 색인 요청한 URL 집합.
+
+    근거: 과거 실행이 남긴 index_urls_YYYYMMDD.txt 와 index_requested_state.json.
+    사용자 지시(2026-12-30): 한 번 요청한 URL 은 다시 요청하지 않는다.
+    """
+    import glob
+    seen: set[str] = set()
+    for path in glob.glob(os.path.join(HERE, "index_urls_*.txt")):
+        try:
+            for line in open(path, encoding="utf-8"):
+                u = line.strip()
+                if u:
+                    seen.add(u)
+        except Exception:
+            pass
+    state = os.path.join(HERE, "index_requested_state.json")
+    if os.path.exists(state):
+        try:
+            seen |= set(json.load(open(state, encoding="utf-8")).keys())
+        except Exception:
+            pass
+    return seen
+
+
+def record_requested(urls: list[str], out_state: str) -> None:
+    import datetime as _dt
+    state = {}
+    if os.path.exists(out_state):
+        try:
+            state = json.load(open(out_state, encoding="utf-8"))
+        except Exception:
+            state = {}
+    now = _dt.datetime.now().astimezone().isoformat(timespec="seconds")
+    for u in urls:
+        state.setdefault(u, now)
+    with open(out_state, "w", encoding="utf-8") as fh:
+        json.dump(state, fh, ensure_ascii=False, indent=2, sort_keys=True)
+
+
 def main() -> int:
     f = sys.argv[1] if len(sys.argv) > 1 else "all_urls.txt"
     start, limit = 0, 999
+    force = "--force" in sys.argv
     for i, a in enumerate(sys.argv):
         if a == "--start":
             start = int(sys.argv[i + 1])
@@ -211,6 +252,21 @@ def main() -> int:
 
     urls = [l.strip() for l in open(f, encoding="utf-8") if l.strip()]
     urls = urls[start:start + limit]
+
+    # 이미 요청한 URL 은 건너뛴다 (--force 이면 예외).
+    if not force:
+        done = already_requested()
+        keep, skipped = [], []
+        for u in urls:
+            (skipped if u in done else keep).append(u)
+        if skipped:
+            print(f"[skip] 이미 요청한 URL {len(skipped)}건 — 재요청 안 함", flush=True)
+            for u in skipped:
+                print("   ", urllib.parse.unquote(u.replace(SITE, ""))[:60], flush=True)
+        urls = keep
+        if not urls:
+            print("새로 요청할 URL 이 없습니다. (모두 이미 요청됨 — Google 크롤 대기)", flush=True)
+            return 0
     out = os.path.join(HERE, "index_request_results.json")
     results = []
     if start > 0 and os.path.exists(out):
@@ -242,6 +298,9 @@ def main() -> int:
         ws.close()
 
     ok = sum(1 for r in results if r["result"].startswith("OK"))
+    ok_urls = [r["url"] for r in results if r["result"].startswith("OK")]
+    if ok_urls:
+        record_requested(ok_urls, os.path.join(HERE, "index_requested_state.json"))
     print(f"\n요약: 성공 {ok} / 시도 {len(results)}")
     return 0
 

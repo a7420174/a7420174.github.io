@@ -49,56 +49,6 @@
       "title": "University of Texas MD Anderson Cancer Center — Park Laboratory (Jae-Il Park) - 박사후연구원 (3명)",
       "url": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065878",
       "validThrough": "2027-01-29"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-21",
-      "description": "석사 이상, 경력 3~8년, 질량분석 데이터 처리·정량·QC 경험, 단백질-약물 활성 예측 모델링 경험 우대 HRMS 질량분석 데이터 처리·정량·QC와 통계 분석, 약물 처리에 따른 단백질 변화 분석과 타깃 후보 도출, 실험 설계 단계 참여, 단백질-약물 활성 예측 모델 개발·고도화와 벤치마크 설계, 바이오메디컬 데이터베이스 통합 분석과 데이터 플랫폼 운영",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)바이온사이트 (Bionsight, chemoproteomics 신약개발 플랫폼)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "성동구",
-          "addressRegion": "서울특별시",
-          "postalCode": "04766",
-          "streetAddress": "서울 성동구"
-        }
-      },
-      "title": "(주)바이온사이트 (Bionsight, chemoproteomics 신약개발 플랫폼) - [Bionsight] Data Scientist",
-      "url": "https://career.rememberapp.co.kr/job/posting/332083",
-      "validThrough": "2026-12-31"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-11-21",
-      "description": "대졸(4년) 이상, 바이오·유전공학·생화학·의과학·생명과학 등 관련 전공, 유관업무 경력자 우대 체외진단 제품 개발, 프로테오믹스 분석 및 바이오마커 개발, 화장품 원료 개발",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "제노마인(주)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "포항시 남구",
-          "addressRegion": "경상북도",
-          "postalCode": "37673",
-          "streetAddress": "경북 포항시 남구"
-        }
-      },
-      "title": "제노마인(주) - 체외진단 제품 개발 / 프로테오믹스 분석 및 연구개발",
-      "url": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10065810",
-      "validThrough": "2026-12-31"
     }
   ],
   "Bioinformatics-채용공고-2026년-11월-4주차": [
@@ -129,31 +79,6 @@
     }
   ],
   "Bioinformatics-채용공고-2026년-12월-1주차": [
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-05",
-      "description": "경력 무관, 신입도 지원할 수 있습니다. 석사 이상. 학부는 생명과학·약학·화학·공학 계열, 대학원은 IT+BT 융합·의생명공학·신약개발 관련 전공 AI 기반 신약개발 연구·분석, IT+BT 융합 기술을 활용한 신약개발, 항체 및 저분자 화합물 연구개발, 컴퓨터 기반 분자 구조·상호작용 분석, ABC 플랫폼을 활용한 후보물질 분석, 바이오·화학 연구데이터 분석 생물정보학·화학정보학 지식, Python 활용, 항체·단백질 구조 분석, 분자 모델링·시뮬레이션 경험",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)에이아이클라우드"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "포항시 북구",
-          "addressRegion": "경상북도",
-          "postalCode": "37673",
-          "streetAddress": "포항지식산업센터"
-        }
-      },
-      "title": "(주)에이아이클라우드 - 신약개발 IT+BT 융합연구원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55720245",
-      "validThrough": "2026-12-31"
-    },
     {
       "@type": "JobPosting",
       "datePosted": "2026-12-05",
@@ -204,30 +129,6 @@
     }
   ],
   "Bioinformatics-채용공고-2026년-12월-2주차": [
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-12",
-      "description": "생물정보학·계산생물학·컴퓨터과학·유전체학 등 관련 분야 박사학위, 딥러닝·자연어처리 배경, Python 및 TensorFlow·PyTorch 활용, 생물정보학 도구와 유전체 데이터 분석 경험 트랜스포머 기반 세균 유전체 언어 모델 개발·구현, 대규모 세균 유전체 데이터 학습·평가, 유전자 기능 예측·항생제 내성 분석·진화 연구 적용, 논문 작성, 내외부 공동연구 BERT·GPT 등 트랜스포머 구조 경험, 세균 유전체 데이터 작업 경험, 생물정보학 응용 소프트웨어 개발, 클라우드 컴퓨팅",
-      "directApply": false,
-      "employmentType": "OTHER",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Mohammed VI Polytechnic University (UM6P) 컴퓨팅대학 생물정보학 연구실"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "벤",
-          "addressRegion": "",
-          "streetAddress": "Ben Guerir"
-        }
-      },
-      "title": "Mohammed VI Polytechnic University (UM6P) 컴퓨팅대학 생물정보학 연구실 - COLCOM - Postdoctoral Researcher in Genomic Language Models for Bacterial Genomes",
-      "url": "https://jobs.ac.kr/recruit-detail/2000494",
-      "validThrough": "2027-01-01"
-    },
     {
       "@type": "JobPosting",
       "datePosted": "2026-12-12",
@@ -375,104 +276,6 @@
     }
   ],
   "Bioinformatics-채용공고-2026년-12월-3주차": [
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-19",
-      "description": "경력 10년 이상. AI/ML, 생물정보학, 계산생물학, 의공학, 생명과학, 의학 등 관련 전공 석사 이상 또는 동등한 전문 실적. 실제 바이오·의료 데이터를 활용한 AI/ML 연구개발·제품개발 경험과 모델 검증에 대한 직접적 기술 이해. 바이오진단·정밀의료·의료 AI 과제의 연구기획부터 PoC·임상 검증·제품화 단계에서 책임 역할 경험 신규 진단사업 기획(질환별 미충족 의료수요, 바이오마커 근거, 경쟁기술, 시장성, 규제·수가·사업모델 검토와 투자 로드맵). 타액 내 단백질·핵산·대사물질·전기화학 신호 데이터를 검토하고 적합한 분석법과 AI/ML 모델 전략 수립. 검체·임상 데이터 수집·표준화와 동의·보안·거버넌스, 환자 단위 데이터 분리, 외부검증, 편향·데이터 누출 방지, 재현성·설명가능성·성능 모니터링 체계 구축. PoC부터 사업화까지 실행과 경영진 보고 박사 또는 MD-PhD. 액체생검, 암 조기진단, 타액 바이오마커, 분자진단·다중오믹스, 심혈관·신경퇴행성질환 경험. AI 의료기기 허가·임상 검증·상용화 실적. 글로벌 공동연구, 기술이전, 사업제휴, 투자·예산 검토, 영어 협상, 논문·특허·제품 성과",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)인싸이트에이치알지 (코스닥 상장 바이오진단 기업 포지션)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "서초구",
-          "addressRegion": "서울특별시",
-          "postalCode": "06611",
-          "streetAddress": "강남대로"
-        }
-      },
-      "title": "(주)인싸이트에이치알지 (코스닥 상장 바이오진단 기업 포지션) - 바이오진단 AI 전문가 (경력 10년 이상)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55834800",
-      "validThrough": "2026-12-29"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-19",
-      "description": "경력 7년 이상(과장급 이상). 관련 전공(생명정보학, 생물학, 전산학 등) 박사 이상. 관련 논문 작성 경험, 프로그래밍 언어 1개 이상(R, Python, Perl, JAVA 등), Linux 환경 숙련 NGS 기반 바이오마커 발굴. 유전자 패널 시퀀싱을 통한 연구·개발. 분석 파이프라인 구축·관리. 팀원·파트원 매니지먼트 기업체·연구기관 프로젝트 운영 경험. 인간 유전체·전사체 데이터 분석 경력. AI/ML 기반 데이터 분석 경험. 통계분석 경험, 중간 관리자 근무 경험",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)케이와이씨지 (KYCG)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "금천구",
-          "addressRegion": "서울특별시",
-          "postalCode": "08511",
-          "streetAddress": "서울 금천구 벚꽃로 14"
-        }
-      },
-      "title": "(주)케이와이씨지 (KYCG) - Bioinformatics 팀장 (BI 팀장)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55846551",
-      "validThrough": "2026-12-30"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-19",
-      "description": "생물정보학·컴퓨터과학·IT·소프트웨어 개발 분야 박사 학위 또는 그에 준하는 경력. 생물정보학 분석·워크플로, 데이터 분석 인프라, IT·소프트웨어 개발 가운데 하나 이상에서 실무 경험이 있어야 합니다. 기획부터 실행까지 프로젝트를 독립적으로 주도하는 역량, 다기관 분산 프로젝트 조율 능력, IT 엔지니어와 생물학자·임상의 모두와 소통할 수 있는 영어 말하기·쓰기 실력이 요구됩니다 GDI, 1+Million Genomes, Genome of Europe 등 연합형 유전체 데이터 인프라 프로젝트의 기술적 주도. 여러 기관·파트너 간 분산 협업 조율·통합. 민감한 데이터에서 AI·에이전트형 AI가 안전하게 작동하도록 하는 작업. 주니어 연구원 지도와 파트너 창구 역할 오믹스·다중오믹스 데이터 분석 경험. 민감한 건강 데이터·연합 분석·연합 학습·클라우드 및 컨테이너 기반 인프라 경험. AI를 민감 데이터에 적용한 경험. 국제·유럽 공동 연구 프로젝트 참여 경험",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Masaryk University CEITEC MU 생물정보학 핵심시설 (Bioinformatics Core Facility)"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "브르노",
-          "addressRegion": "",
-          "streetAddress": "체코 브르노"
-        }
-      },
-      "title": "Masaryk University CEITEC MU 생물정보학 핵심시설 (Bioinformatics Core Facility) - Senior Researcher / Staff Scientist in Federated Genomic Data Infrastructure",
-      "url": "https://jobs.ac.kr/recruit-detail/1999565",
-      "validThrough": "2026-12-31"
-    },
-    {
-      "@type": "JobPosting",
-      "datePosted": "2026-12-19",
-      "description": "컴퓨터공학·통계학·생물정보학 또는 관련 분야 석사 이상. PyTorch로 딥러닝 모델을 직접 설계·학습한 경험. 효율적인 수치 연산 코드를 작성할 수 있는 Python 개발 역량. FDR(거짓발견률) 제어 등 통계 지식과 성능 향상과 노이즈를 구분하는 실험 설계 역량 DelPi 모델·학습·재점수화 개선과 FDR 제어를 통한 펩타이드 동정 성능 향상. 대규모 시료 코호트에서 일관된 펩타이드·단백질 정량 방법 개발. 번역 후 변형(PTM) 위치 특정과 예상치 못한 변형·서열 변이 검출을 위한 AI/ML 방법 개발. 독립 평가 데이터셋 벤치마킹과 빠르고 안정적인 분석 소프트웨어 구현. 논문 발표, 특허 출원, 오픈소스 공개 DIA-NN·Spectronaut·FragPipe 등 단백체 데이터 분석 경험. Prosit·AlphaPeptDeep·Casanovo 등 스펙트럼·펩타이드 서열 딥러닝 모델 이해. 대규모 모델 학습 또는 자기지도학습 경험. 병렬화·JIT 컴파일·GPU 연산 또는 Rust·C++·C#를 통한 수치 연산 가속 경험. AI 코딩 에이전트의 도구·컨텍스트 구성과 결과 검증 경험",
-      "directApply": false,
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "(주)베르티스"
-      },
-      "jobLocation": {
-        "@type": "Place",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressLocality": "과천시",
-          "addressRegion": "경기도",
-          "streetAddress": "과천본사"
-        }
-      },
-      "title": "(주)베르티스 - AI Informatics 팀 연구원 (경력 2년 이상)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55875865",
-      "validThrough": "2026-12-31"
-    },
     {
       "@type": "JobPosting",
       "datePosted": "2026-12-19",
@@ -1008,6 +811,182 @@
       "title": "(주)리소리우스 (AI for Science, 뇌질환 연구) - 뇌질환 AI 연구 Scientist·Research Engineer",
       "url": "https://www.ibric.org/bric/biojob/recruit.do?mode=view&articleNo=10071426",
       "validThrough": "2027-03-04"
+    }
+  ],
+  "Bioinformatics-채용공고-2027년-1월-1주차": [
+    {
+      "@type": "JobPosting",
+      "datePosted": "2027-01-02",
+      "description": "신입·경력 지원 가능. 석사 또는 박사 이상이며 졸업 예정자도 지원할 수 있다. 계산화학·의약화학·약학·구조생물학·생물정보학 등 유관 전공. 석사 학위자는 관련 실무 경력 3년 이상, 박사 학위자는 1년 이상. Protein Preparation과 AutoDock·DiffDock 같은 도킹 소프트웨어, PyMOL·VMD 같은 분자 시각화 툴, GROMACS·OpenMM·AMBER를 활용한 MD·FEP 연구 경험이 필수 구조 기반 신약 설계(SBDD)와 가상 탐색, 단백질-리간드 분자 도킹. 분자 동역학과 자유 에너지 계산(FEP)으로 결합 친화도 예측. AlphaFold·Boltz-2를 활용한 단백질 3D 구조 생성과 모델링. Hit-to-Lead·Lead Optimization과 Design–Make–Test–Analyze(DMTA) 사이클 지원 AlphaFold·Boltz-2 등을 실제 연구 파이프라인에 적용해 본 경험. Hit-to-Lead·Lead Optimization에서 활성·선택성·물성 개선을 이룬 경험. Python 기반 분석 자동화와 GPU·HPC(Slurm) 사용 경험",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)바스젠바이오"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "마포구",
+          "addressRegion": "서울특별시",
+          "postalCode": "03925",
+          "streetAddress": "서울 마포구 마포대로 109 롯데캐슬 프레지던트 101동 1901호"
+        }
+      },
+      "title": "(주)바스젠바이오 - AI 신약사업본부 CADD 연구원 (1명)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55834155",
+      "validThrough": "2027-01-03"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2027-01-02",
+      "description": "모집 분야 관련 전공 석사 이상. 2027년 2월 1일(3월도 가능) 임용 뒤 연구소 상근 근무가 가능해야 하며 국가공무원법 제33조 결격사유가 없어야 한다 AI 가상실험실과 자율실험실 구축, 프로토콜·데이터 체계 정립. AI신약개발 융합전공 대학원생 교육과 PBL 프로젝트 운영. 글로컬랩 사업기획과 학술 지원 LLM·AI 에이전트 개발, 다중오믹스 분석, AI 기반 신약·소재 설계, 실험 자동화 실무 경험. 논문·특허·기술이전·공개 소프트웨어 실적. 대학원생·기업 대상 교육·강의 경험",
+      "directApply": false,
+      "employmentType": "OTHER",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "한양대학교 첨단바이오융합연구소(HY-ABC), 서울캠퍼스"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "한양대학교",
+          "addressRegion": "서울특별시",
+          "streetAddress": "HY-ABC"
+        }
+      },
+      "title": "한양대학교 첨단바이오융합연구소(HY-ABC), 서울캠퍼스 - 특임연구원(전임연구원) — AI Virtual Lab Scientist·Self-Driving Lab Scientist·AI Drug Discovery Scientist (석사급·박사급 0명)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55816028",
+      "validThrough": "2027-01-08"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2027-01-02",
+      "description": "계산화학·의약화학·화학정보학·구조생물학 등 관련 분야 석사 이상. 석사 후 1년 이상 또는 박사 신입. CADD·SBDD와 분자 모델링 실무 경험. 신약개발 연구 프로세스에 대한 이해 SBDD·LBDD 기반 신약 후보물질 발굴과 설계. 분자 도킹·가상 스크리닝·단백질-리간드 상호작용 분석. 분자 동역학·FEP·MM/GBSA 기반 결합친화도 예측. Hit Identification과 Hit-to-Lead·Lead Optimization. QSAR·ADMET 예측과 분자 최적화. AI·양자화학 기반 분자 모델링 제약·바이오텍 신약개발 조직 경력과 파이프라인 참여 경험. MD·FEP·QSAR 계산화학 연구 경험. AI Drug Discovery 또는 양자화학 경험. 글로벌 공동연구와 영어 커뮤니케이션 역량",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)스카우트(스카우트서치). 제약·바이오 전문 헤드헌팅으로, 고객사는 양자컴퓨팅·AI·계산화학을 융합해 신약개발·분자 시뮬레이션 솔루션을 개발하는 국내 딥테크 기업"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "서초구",
+          "addressRegion": "서울특별시",
+          "postalCode": "06611",
+          "streetAddress": "지원 접수는 스카우트서치, 서울 강남구 언주로 431"
+        }
+      },
+      "title": "(주)스카우트(스카우트서치). 제약·바이오 전문 헤드헌팅으로, 고객사는 양자컴퓨팅·AI·계산화학을 융합해 신약개발·분자 시뮬레이션 솔루션을 개발하는 국내 딥테크 기업 - CADD / Computational Chemistry Research Scientist (~수석, 1명)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55919330",
+      "validThrough": "2027-01-08"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2027-01-02",
+      "description": "관련 분야 석사 이상(팀장급은 박사 학위), 졸업 예정자도 지원할 수 있다. 경력 무관. 화학·생물학·물리학·생명정보학·계산화학·계산생물학·컴퓨터공학·인공지능 등 전공. 합성분자·바이오분자·바이오소재 분자설계, 분자 도킹, AI, QM을 활용한 경험 구조 기반·AI 기반 합성 및 바이오 의약품 설계. NVIDIA GPU·소프트웨어를 활용한 신약설계 협력 연구. 펩타이드 기반 신약설계와 새로운 모달리티 의약품 설계. GHP-QUP 하이브리드 환경에서의 신약설계 관련 분야 경력자, 팀리더 경력 보유자",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(사)분자설계연구소 (BMD)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "연수구",
+          "addressRegion": "인천광역시",
+          "postalCode": "21984",
+          "streetAddress": "인천 연수구 송도과학로 85 연세대학교 국제캠퍼스 진리관A동 2층"
+        }
+      },
+      "title": "(사)분자설계연구소 (BMD) - CADD·AI 기반 신약설계 연구원 3명 (팀장급, 연구원급)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55944236",
+      "validThrough": "2027-01-27"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2027-01-02",
+      "description": "박사 학위 소지자(전공 무관), 경력 1~10년. AI·빅데이터 분야 연구업적 3편 이상 또는 관련 연구개발 경력 5년 이상 중 하나를 충족해야 한다 AI 기반 타깃 발견과 약물 재창출 연구. 바이오 빅데이터 분석과 질환-유전자-약물 연관성 탐색. LLM·AI 에이전트를 활용한 생명과학 연구 자동화. 최신 AI·생물정보학 기술의 연구와 적용 생물정보학·계산생물학·시스템생물학 연구 경험. 유전체·전사체·단일세포 데이터 분석 경험. 머신러닝·딥러닝 활용 연구 경험. Python 데이터 분석. LLM·에이전트·RAG 등 최신 AI 기술에 대한 관심",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)아론티어 (AI 기반 단백질 구조 기반 신약개발 플랫폼)"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "서초구",
+          "addressRegion": "서울특별시",
+          "postalCode": "06611",
+          "streetAddress": "서울 서초구 강남대로 241 15층"
+        }
+      },
+      "title": "(주)아론티어 (AI 기반 단백질 구조 기반 신약개발 플랫폼) - Bioinformatics Research Scientist",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55953016",
+      "validThrough": "2027-01-27"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2027-01-02",
+      "description": "생화학·전산생물학·구조생물학·구조 생물정보학 등 관련 분야 석사 학위 또는 이에 상응하는 산업 경험. RFdiffusion·ProteinMPNN·Rosetta 등 단백질·항체 디자인 도구, AlphaFold2/3·Chai-1·Boltz-2 등 구조 예측 도구, ChimeraX·PyMOL 사용에 능숙해야 한다. 전문연구요원 신규 편입·전직 지원 가능 AI 기반 단백질 설계와 검증. 서열·구조 데이터 분석과 모델 개선. 단백질·항체 디자인 관련 AI 모델 개발, AI 개발자·협력자와의 협업 관련 분야 박사. 단백질·펩타이드·항체 디자인 성공 사례나 SCI급 논문·학회 발표. 구조생물학 연구 경험(X-ray crystallography·cryo-EM·NMR). Linux·Python. 생성형 AI·머신러닝 활용 경험. 상동성 기반·구조적 바이오인포매틱스 경험",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "(주)아론티어"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "서초구",
+          "addressRegion": "서울특별시",
+          "postalCode": "06611",
+          "streetAddress": "서울 서초구 강남대로 241 15층"
+        }
+      },
+      "title": "(주)아론티어 - Computational Protein Design Scientist (병역특례)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55953011",
+      "validThrough": "2027-01-27"
+    },
+    {
+      "@type": "JobPosting",
+      "datePosted": "2027-01-02",
+      "description": "경력 1년 이상. 생물정보학·전산생물학·생명과학·통계학·컴퓨터공학 등 관련 분야 석사 이상 또는 이에 준하는 연구 경험. Python 또는 R로 생물학 데이터를 분석한 경험, Bioconductor·Pandas 등 라이브러리 활용. Linux/Unix 명령줄. 머신러닝·AI를 활용한 생물학 데이터 분석 경험. 유전체·전사체 등 오믹스 데이터와 single-cell RNA-seq·공간전사체 분석 경험. 통계 분석과 데이터 시각화 역량 DepMap·TCGA·GTEx 같은 공공 데이터베이스와 사내 전사체 등 오믹스 데이터를 통계·pathway·network 분석과 시각화로 통합해 혁신신약 타깃·바이오마커 가설을 도출하고 검증. Bulk·single-cell RNA-seq와 phenotypic screening 데이터 통합 분석으로 암세포 모델 특성과 신규 치료제 작용기전 연구. 재현 가능한 bioinformatics workflow 구축·관리, sample metadata·data provenance 관리, 논문·보고서 작성 지원 신약개발 타깃 발굴·바이오마커 연구 경험. 다중오믹스 통합 분석. 시스템스 바이올로지 기반 pathway·network 분석. Git과 재현 가능한 워크플로 활용. 대용량 데이터 처리·클라우드 컴퓨팅. 영어 커뮤니케이션",
+      "directApply": false,
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "오스코텍"
+      },
+      "jobLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressLocality": "성남시 분당구",
+          "addressRegion": "경기도",
+          "postalCode": "13494",
+          "streetAddress": "경기 성남시 분당구 대왕판교로 700 코리아바이오파크"
+        }
+      },
+      "title": "오스코텍 - Bioinformatics Scientist (혁신기술팀, 1명)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55937749",
+      "validThrough": "2027-01-27"
     }
   ]
 }
